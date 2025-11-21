@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    background-color: rgb(255, 241, 241);
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+    border: 1px solid plum;
+    width: 45%;
+    height: auto;
+    background-color: #ffc0cb40;
+    display: flex;
+}
+.carddetail{
+    width: 100%;
+    padding: 2rem;
+}
+.firsthalf{
+    padding-bottom: 1rem;
+    border-bottom: 3.5px solid rgb(241, 136, 154);
+}
+.logo{
+    display: flex;
+}
+.logo_design{
+    width: 15%;
+    height: 3rem;
+}
+.title{
+    margin: 0 1rem;
+}
+.owner_name{
+    color: rgb(250, 164, 178);
+    font-size: 1.5rem;
+    width: 90%;
+}
+.owner_paragraph{
+    color: #80008072;
+    font-size: 0.89rem;
+    margin-left: -1.8rem;
+}
+
+.secondhalf{
+    padding: 1rem 0;
+    border-bottom: 3.5px solid rgb(241, 136, 154);
+}
+.mainhead{    
+    color: rgb(241, 136, 154);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.mainparagraph{
+    font-size: 2rem;
+    color: #8c138cc0;
+    font-weight: 600;
+}
+.mainbuy{
+    font-weight: bold;
+    padding-top: 0.1rem;
+}
+.buycontent{
+    font-size: 0.89rem;
+    color: #000;
+}
+li{
+    margin-left: 1rem;
+    color: rgb(241, 136, 154);
+}
+
+.thirdhalf{
+    padding-top: 1rem;
+}
+.contact{
+    display: flex;
+    gap: 0.1rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #8c138c;
+    text-align: center
+}
+.fa-solid{
+    font-size: 1.2rem;
+}
+
+
+.detailcard{
+    padding: 0 2rem;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.page_image{
+    background-color: #ffc0cb6c;
+}
+.firstimage{
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+}
+.marimage{
+    padding-top: 1.5rem;
+}
+.image_size{
+    width: 45%;
+    height: 6rem;
+    border-radius: 50px;
+}
+.mainimage{
+    padding-top: 0.5rem;
+}
+.main_img{
+    margin-left: -5rem;
+    width: 180%;
+    height: 15rem;
+}
+
+
+
+
+@media (max-width: 768px){
+    .container{
+        height: auto;
+    }
+    .card{
+        width: 90%;
+        height: 90%;
+        flex-direction: column;
+    }
+    .carddetail{
+        width: auto;
+    }
+    .main_img{
+        margin-left: 0;
+        width: 110%;
+    }  
+    .image_size{
+        width: 40%;
+        height: 6rem;
+    } 
+}
